@@ -23,7 +23,7 @@ var Model = cassmask.model('Model', new cassmask.Schema({
       else next('col4 is not long enough!');
     }
   },
-  cal5: cassmask.INT,
+  col5: cassmask.INT,
   // Primary Keys (Partition & Clustering Column)
   keys: ['col1', 'col2'];
 }));
