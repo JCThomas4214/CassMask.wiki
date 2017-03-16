@@ -1,5 +1,5 @@
 ```js
-let ModelScehma = new cassmask.Schema({
+var ModelScehma = new cassmask.Schema({
   // declare schema type values
   id:{
     type: cassmask.UUID,
