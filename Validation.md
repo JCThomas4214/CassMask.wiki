@@ -23,5 +23,5 @@ var ModelScehma = new cassmask.Schema({
 //   else next('name is not long enough!');
 // });
 
-export default cassmask.model<IModelSchema>('Model', new ModelSchema());
+module.exports = cassmask.model<IModelSchema>('Model', new ModelSchema());
 ```
