@@ -1,5 +1,5 @@
 ```js
-var ModelScehma = new cassmask.Schema({
+var Model = cassmask.model('Model', new cassmask.Schema({
   // declare schema type values
   id:{
     type: cassmask.UUID,
@@ -15,7 +15,7 @@ var ModelScehma = new cassmask.Schema({
   },
   points: cassmask.INT,
   keys: ['id', 'name']
-});
+}));
 
 // You can also...
 // ModelSchema.validate('name', function(name, next) {
@@ -23,5 +23,5 @@ var ModelScehma = new cassmask.Schema({
 //   else next('name is not long enough!');
 // });
 
-module.exports = cassmask.model<IModelSchema>('Model', new ModelSchema());
+module.exports = Model;
 ```
